@@ -130,7 +130,20 @@
     }
 
     .hero-founder-backdrop {
-      background: radial-gradient(circle at 50% 35%, #2a2a2a 0%, #121212 48%, #000000 100%);
+      background: radial-gradient(circle at 50% 42%, #525252 0%, #262626 36%, #0d0d0d 68%, #000000 100%);
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+    }
+
+    .hero-slide img.hero-founder-img {
+      width: auto;
+      height: 86vh;
+      max-height: 760px;
+      max-width: 92vw;
+      object-fit: contain;
+      object-position: bottom center;
+      filter: grayscale(100%) contrast(1.14) brightness(1.18);
     }
 
     /* Campaign Archive Image Zoom */
@@ -304,7 +317,7 @@
           src="assets/founder-adama-jobe.png"
           onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=1400&q=80';"
           alt="Adama Jobe, Founder of THE BOARD MODEL MANAGEMENT"
-          class="object-cover object-top"
+          class="hero-founder-img"
           fetchpriority="high"
           decoding="async"
         />
@@ -319,7 +332,7 @@
         <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=1400&q=80" alt="Men division black and white portrait" class="object-cover object-top" loading="lazy" decoding="async" />
       </div>
       <!-- Editorial Vignette -->
-      <div class="absolute inset-0 bg-gradient-to-b from-pureblack/75 via-pureblack/45 to-pureblack"></div>
+      <div class="absolute inset-0 bg-gradient-to-b from-pureblack/55 via-pureblack/15 to-pureblack/85"></div>
     </div>
 
     <!-- Top Spacer -->
@@ -332,13 +345,13 @@
         <span class="font-mono text-[10px] uppercase tracking-[0.28em] text-mist">LONDON / PARIS / MILAN / NEW YORK</span>
       </div>
 
-      <h1 id="kineticTitle" class="font-serif font-light tracking-[0.14em] text-4xl sm:text-6xl md:text-7xl lg:text-[5.5rem] leading-[1.03] text-purewhite uppercase" data-lines="THE BOARD|MODEL MANAGEMENT">
+      <h1 id="kineticTitle" class="font-serif font-light tracking-[0.14em] text-4xl sm:text-6xl md:text-7xl lg:text-[5.5rem] leading-[1.03] text-purewhite uppercase drop-shadow-[0_2px_20px_rgba(0,0,0,0.85)]" data-lines="THE BOARD|MODEL MANAGEMENT">
         THE BOARD<br />MODEL MANAGEMENT
       </h1>
 
       <!-- Monochrome Cipher Decryption Motto -->
       <div class="mt-7 flex justify-center">
-        <p id="cipherTagline" class="font-mono text-xs sm:text-sm tracking-[0.24em] uppercase text-mist/90 cursor-pointer select-none px-4 py-2 border border-transparent hover:border-white/15 transition-colors" data-final="A GLOBAL AGENCY, ROOTED IN TALENT, DRIVEN BY OPPORTUNITY." title="Hover to re-run cipher">
+        <p id="cipherTagline" class="font-mono text-xs sm:text-sm tracking-[0.24em] uppercase text-purewhite/95 drop-shadow-[0_2px_12px_rgba(0,0,0,0.9)] cursor-pointer select-none px-4 py-2 border border-transparent hover:border-white/15 transition-colors" data-final="A GLOBAL AGENCY, ROOTED IN TALENT, DRIVEN BY OPPORTUNITY." title="Hover to re-run cipher">
           A GLOBAL AGENCY, ROOTED IN TALENT, DRIVEN BY OPPORTUNITY.
         </p>
       </div>
